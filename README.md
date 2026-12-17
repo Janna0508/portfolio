@@ -2,6 +2,8 @@
 
 Site web portfolio présentant mon parcours, mes compétences, mes autoformations et mes projets en tant qu'étudiante en 1re année de BTS SIO (option SLAM).
 
+**Voir le portfolio en ligne :** [https://janna0508.github.io/portfolio/](https://janna0508.github.io/portfolio/)
+
 ## Fonctionnalités
 - **Barre latérale fixe :** navigation rapide vers toutes les sections (*Accueil*, *À propos*, *Parcours*, *Compétences*, *Autoformations*, *Projets*, *Contact*) et accès direct au CV.
 - **Frise chronologique (`Parcours`) :** présentation de mes formations et expériences avec fenêtres modales (`<dialog>`) pour détailler le BTS SIO option SLAM et le Bac STI2D spécialité SIN.
